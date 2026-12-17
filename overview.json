@@ -1,0 +1,378 @@
+{
+  "rootFolder": "c:\\New folder\\Automation",
+  "analyzedAt": "2026-12-16T11:52:27.394Z",
+  "rootStructure": [
+    {
+      "name": ".github",
+      "type": "dir"
+    },
+    {
+      "name": ".gitignore",
+      "type": "file",
+      "size": 149,
+      "lines": 11
+    },
+    {
+      "name": "allure-results",
+      "type": "dir"
+    },
+    {
+      "name": "node_modules",
+      "type": "dir"
+    },
+    {
+      "name": "package-lock.json",
+      "type": "file",
+      "size": 17674,
+      "lines": 538
+    },
+    {
+      "name": "package.json",
+      "type": "file",
+      "size": 740,
+      "lines": 27
+    },
+    {
+      "name": "pages",
+      "type": "dir"
+    },
+    {
+      "name": "playwright-report",
+      "type": "dir"
+    },
+    {
+      "name": "playwright.config.ts",
+      "type": "file",
+      "size": 766,
+      "lines": 37
+    },
+    {
+      "name": "README.md",
+      "type": "file",
+      "size": 1281,
+      "lines": 49
+    },
+    {
+      "name": "test-results",
+      "type": "dir"
+    },
+    {
+      "name": "tests",
+      "type": "dir"
+    },
+    {
+      "name": "tsconfig.json",
+      "type": "file",
+      "size": 293,
+      "lines": 12
+    }
+  ],
+  "rootFileSnippets": {
+    "package-lock.json": [
+      "{",
+      "\"name\": \"automation\",",
+      "\"version\": \"1.0.0\",",
+      "\"lockfileVersion\": 3,",
+      "\"requires\": true,",
+      "\"packages\": {",
+      "\"\": {",
+      "\"name\": \"automation\",",
+      "\"version\": \"1.0.0\",",
+      "\"license\": \"ISC\","
+    ],
+    "package.json": [
+      "{",
+      "\"name\": \"automation\",",
+      "\"version\": \"1.0.0\",",
+      "\"description\": \"\",",
+      "\"scripts\": {",
+      "\"test\": \"playwright test\",",
+      "\"test:chromium\": \"playwright test --project=chromium\",",
+      "\"test:headed\": \"playwright test --headed\",",
+      "\"test:ui\": \"playwright test --ui\",",
+      "\"test:debug\": \"playwright test --debug\","
+    ],
+    "playwright.config.ts": [
+      "import { defineConfig, devices } from '@playwright/test';",
+      "",
+      "export default defineConfig({",
+      "testDir: './tests',",
+      "fullyParallel: true,",
+      "forbidOnly: !!process.env.CI,",
+      "retries: process.env.CI ? 2 : 0,",
+      "workers: process.env.CI ? 1 : undefined,",
+      "reporter: [['list'], ['allure-playwright']],",
+      "timeout: 30_000,"
+    ],
+    "README.md": [
+      "# GreenKart Playwright Automation",
+      "",
+      "TypeScript end-to-end tests for the GreenKart storefront powered by Playwright Test.",
+      "",
+      "## Setup",
+      "",
+      "```powershell",
+      "npm install",
+      "npx playwright install",
+      "```"
+    ],
+    "tsconfig.json": [
+      "{",
+      "\"compilerOptions\": {",
+      "\"target\": \"ES2022\",",
+      "\"module\": \"Node16\",",
+      "\"moduleResolution\": \"Node16\",",
+      "\"strict\": true,",
+      "\"esModuleInterop\": true,",
+      "\"skipLibCheck\": true,",
+      "\"types\": [\"node\"]",
+      "},"
+    ]
+  },
+  "importantFolders": [
+    {
+      "path": "test-results",
+      "category": "tests",
+      "fileCount": 6
+    },
+    {
+      "path": "test-results\\example-adding-a-product-updates-the-cart-count-chromium",
+      "category": "examples",
+      "fileCount": 1
+    },
+    {
+      "path": "test-results\\example-cart-shows-the-selected-product-and-its-price-chromium",
+      "category": "examples",
+      "fileCount": 1
+    },
+    {
+      "path": "test-results\\example-product-quantity-can-be-increased-chromium",
+      "category": "examples",
+      "fileCount": 1
+    },
+    {
+      "path": "test-results\\example-search-filters-the-product-catalog-chromium",
+      "category": "examples",
+      "fileCount": 1
+    },
+    {
+      "path": "test-results\\example-storefront-loads-with-products-and-search-chromium",
+      "category": "examples",
+      "fileCount": 1
+    },
+    {
+      "path": "tests",
+      "category": "tests",
+      "fileCount": 2,
+      "primaryLanguage": "TypeScript"
+    }
+  ],
+  "readmeParagraphs": {
+    "root": "# GreenKart Playwright Automation\r\n\r\nTypeScript end-to-end tests for the GreenKart storefront powered by Playwright Test.\r"
+  },
+  "totals": {
+    "numFiles": 44,
+    "numDirs": 14,
+    "totalSizeBytes": 583960,
+    "totalLinesOfCode": 124
+  },
+  "fileCategories": {
+    "documentation": 13,
+    "other": 2,
+    "config": 25,
+    "source": 4
+  },
+  "linesOfCodePerLanguage": {
+    "TypeScript": 124
+  },
+  "filesPerLanguage": {
+    "TypeScript": 4
+  },
+  "projectTypes": [
+    "JavaScript/Node.js"
+  ],
+  "frameworks": [],
+  "entryPoints": [],
+  "ciCdTools": [],
+  "packageManagers": [
+    "npm/yarn"
+  ],
+  "topLevelDirectories": [
+    {
+      "name": "tests",
+      "numFiles": 2,
+      "totalLoc": 66,
+      "dominantLanguage": "TypeScript"
+    },
+    {
+      "name": "pages",
+      "numFiles": 1,
+      "totalLoc": 21,
+      "dominantLanguage": "TypeScript"
+    },
+    {
+      "name": "allure-results",
+      "numFiles": 21,
+      "totalLoc": 0
+    },
+    {
+      "name": "playwright-report",
+      "numFiles": 6,
+      "totalLoc": 0
+    },
+    {
+      "name": "test-results",
+      "numFiles": 6,
+      "totalLoc": 0
+    }
+  ],
+  "detailedDirectories": [
+    {
+      "path": "tests",
+      "name": "tests",
+      "level": 1,
+      "numFiles": 2,
+      "totalLoc": 66,
+      "dominantLanguage": "TypeScript",
+      "category": "Testing",
+      "description": "Testing module with 2 files (TypeScript)",
+      "subdirectories": []
+    },
+    {
+      "path": "pages",
+      "name": "pages",
+      "level": 1,
+      "numFiles": 1,
+      "totalLoc": 21,
+      "dominantLanguage": "TypeScript",
+      "category": "General",
+      "description": "General module with 1 files (TypeScript)",
+      "subdirectories": []
+    },
+    {
+      "path": "allure-results",
+      "name": "allure-results",
+      "level": 1,
+      "numFiles": 21,
+      "totalLoc": 0,
+      "category": "General",
+      "description": "General module with 21 files",
+      "subdirectories": []
+    },
+    {
+      "path": "playwright-report",
+      "name": "playwright-report",
+      "level": 1,
+      "numFiles": 6,
+      "totalLoc": 0,
+      "category": "General",
+      "description": "General module with 6 files",
+      "subdirectories": [
+        {
+          "path": "playwright-report\\data",
+          "name": "data",
+          "level": 2,
+          "numFiles": 5,
+          "totalLoc": 0,
+          "category": "Data",
+          "description": "Data module with 5 files",
+          "subdirectories": []
+        }
+      ]
+    },
+    {
+      "path": "test-results",
+      "name": "test-results",
+      "level": 1,
+      "numFiles": 6,
+      "totalLoc": 0,
+      "category": "Testing",
+      "description": "Testing module with 6 files",
+      "subdirectories": [
+        {
+          "path": "test-results\\example-adding-a-product-updates-the-cart-count-chromium",
+          "name": "example-adding-a-product-updates-the-cart-count-chromium",
+          "level": 2,
+          "numFiles": 1,
+          "totalLoc": 0,
+          "category": "General",
+          "description": "General module with 1 files",
+          "subdirectories": []
+        },
+        {
+          "path": "test-results\\example-cart-shows-the-selected-product-and-its-price-chromium",
+          "name": "example-cart-shows-the-selected-product-and-its-price-chromium",
+          "level": 2,
+          "numFiles": 1,
+          "totalLoc": 0,
+          "category": "General",
+          "description": "General module with 1 files",
+          "subdirectories": []
+        },
+        {
+          "path": "test-results\\example-product-quantity-can-be-increased-chromium",
+          "name": "example-product-quantity-can-be-increased-chromium",
+          "level": 2,
+          "numFiles": 1,
+          "totalLoc": 0,
+          "category": "General",
+          "description": "General module with 1 files",
+          "subdirectories": []
+        },
+        {
+          "path": "test-results\\example-search-filters-the-product-catalog-chromium",
+          "name": "example-search-filters-the-product-catalog-chromium",
+          "level": 2,
+          "numFiles": 1,
+          "totalLoc": 0,
+          "category": "General",
+          "description": "General module with 1 files",
+          "subdirectories": []
+        },
+        {
+          "path": "test-results\\example-storefront-loads-with-products-and-search-chromium",
+          "name": "example-storefront-loads-with-products-and-search-chromium",
+          "level": 2,
+          "numFiles": 1,
+          "totalLoc": 0,
+          "category": "General",
+          "description": "General module with 1 files",
+          "subdirectories": []
+        }
+      ]
+    }
+  ],
+  "architecturalInsights": {
+    "coreApplications": [],
+    "entryPointDetails": [],
+    "serviceArchitecture": {
+      "microservices": [],
+      "monoliths": [],
+      "libraries": []
+    },
+    "layeredArchitecture": {
+      "presentation": [],
+      "business": [],
+      "data": [],
+      "infrastructure": []
+    }
+  },
+  "largeFiles": [],
+  "dependencies": {
+    "production": [],
+    "development": [
+      "@playwright/test",
+      "@types/node",
+      "allure-commandline",
+      "allure-playwright",
+      "typescript"
+    ],
+    "total": 5
+  },
+  "complexity": {
+    "averageFileSize": 2.8181818181818183,
+    "maxFileSize": 0,
+    "nestedDepth": 0,
+    "estimatedComplexity": "low"
+  }
+}
